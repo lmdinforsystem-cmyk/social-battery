@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 function useLocalStorage(key, initialValue) {
-    const [value, setValue] = useState(() =>{
+    const [value, setValue] = useState(() => {
         try {
             const stored = localStorage.getItem(key);
             return stored !== null ? JSON.parse(stored) : initialValue;
