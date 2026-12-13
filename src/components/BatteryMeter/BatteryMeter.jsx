@@ -1,4 +1,4 @@
-import { getRange } from "../utils/batteryHelpers";
+import { getRange } from "../../utils/batteryHelpers";
 
 function batteryHelpers({ level }) {
     const range = getRange(level);
@@ -7,13 +7,13 @@ function batteryHelpers({ level }) {
         <div className="battery-wrapper">
             <div className="battery">
                 <div className="battery-body">
-                    <div 
+                    <div
                         className="battery-fill"
                         style={{ width: `${level}%`, backgroundColor: range.color }}
-                        />
+                    />
                 </div>
 
-                <div className="battery-tip"/>
+                <div className="battery-tip" />
 
             </div>
             <p className="battery-percent">{level}%</p>
