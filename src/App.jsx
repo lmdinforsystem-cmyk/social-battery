@@ -1,6 +1,6 @@
 import useLocalStorage from "./hooks/useLocalStorage";
 import BatterySelector from "./components/BatteryMeter/BatteryMeter.jsx";
-import BatteryMeter from "./components/ BatterySelector/BatterySelector.jsx";
+import BatteryMeter from "./components/BatterySelector/BatterySelector.jsx";
 import "./App.css";
 
 function App() {
