@@ -26,10 +26,12 @@ function App() {
     if (!plans || plans.length < 2) return;
     setSeed((s) => s + 1 + Math.floor(Math.random() * (plans.length - 1)));
   }
-
+  
+  const [view, setView] = useState("home");
+  
   return (
     <div className="layout">
-      <Header />
+      <Header view={view} onChangeView={setView} />
       <main className="app">
         <h2>¿Cómo está tu batería social hoy?</h2>
         <BatteryMeter level={level} />

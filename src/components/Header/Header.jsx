@@ -1,12 +1,31 @@
-import "./Header.css"
+import "./Header.css";
 
-function Header() {
-    return(
-        <header className="header">
-            <h1 className="header-title">Social Batery</h1>
-             <p className="header-subtitle">¿Cuánta energía social te queda?</p>
-        </header>
-    );
+const LINKS = [
+  { id: "home", label: "Inicio" },
+  { id: "favorites", label: "Favoritos" },
+  { id: "history", label: "Historial" },
+  { id: "stats", label: "Estadísticas" },
+];
+
+function Header({ view, onChangeView }) {
+  return (
+    <header className="header">
+      <h1 className="header-title">Social Battery 🔋</h1>
+      <p className="header-subtitle">¿Cuánta energía social te queda?</p>
+
+      <nav className="header-nav">
+        {LINKS.map(({ id, label }) => (
+          <button
+            key={id}
+            className={view === id ? "header-link active" : "header-link"}
+            onClick={() => onChangeView(id)}
+          >
+            {label}
+          </button>
+        ))}
+      </nav>
+    </header>
+  );
 }
 
 export default Header;
