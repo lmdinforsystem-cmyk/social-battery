@@ -15,6 +15,28 @@
   font-size: 0.9rem;
   color: #666;
 }
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.header-link {
+  padding: 8px 14px;
+  border: 2px solid #ddd;
+  border-radius: 999px;
+  background: white;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.header-link.active {
+  border-color: #444;
+  background: #444;
+  color: white;
+}
 
 @media (min-width: 768px) {
   .header {
