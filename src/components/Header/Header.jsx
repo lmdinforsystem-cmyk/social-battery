@@ -4,7 +4,6 @@ const LINKS = [
   { id: "home", label: "Inicio" },
   { id: "favorites", label: "Favoritos" },
   { id: "history", label: "Historial" },
-  { id: "stats", label: "Estadísticas" },
 ];
 
 function Header({ view, onChangeView }) {
