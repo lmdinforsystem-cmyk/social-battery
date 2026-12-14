@@ -69,6 +69,14 @@
   background: #fff2f6;
   color: var(--favorite);
 }
+.recommendation-img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  margin-bottom: 16px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
 
 @media (min-width: 768px) {
   .recommendation {
@@ -87,5 +95,9 @@
 
   .recommendation-btn:hover {
     background: var(--accent-dark);
+  }
+
+    .recommendation-img {
+    height: 220px;
   }
 }

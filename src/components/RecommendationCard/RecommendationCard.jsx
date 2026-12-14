@@ -15,6 +15,13 @@ function RecommendationCard({
       className="recommendation"
       style={{ borderColor: range.color }}
     >
+      <img
+        className="recommendation-img"
+        src={`/images/${range.id}.jpg`}
+        alt={`Imagen del ${range.label}`}
+        onError={(e) => (e.currentTarget.style.display = "none")}
+      />
+
       <p className="recommendation-level">Tu batería social está al {level}%</p>
       <h3 className="recommendation-mode">
         {range.emoji} {range.label} activado
