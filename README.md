@@ -1,4 +1,5 @@
 # Social Battery 🔋
+Memoria técnica del proyecto: [docs/Memoria.pdf](docs/MemoriaSB.pdf)
 
 Aplicación interactiva que permite medir tu energía social y descubrir recomendaciones de actividades según tu estado de ánimo.
 
