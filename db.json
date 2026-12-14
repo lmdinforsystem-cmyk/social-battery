@@ -1,0 +1,24 @@
+{
+  "plans": [
+    { "id": 1,  "range": "social",   "text": "Sal de fiesta con tus amigos y baila hasta que te duelan los pies." },
+    { "id": 2,  "range": "social",   "text": "Organiza una cena de grupo en un sitio que no conozcas." },
+    { "id": 3,  "range": "social",   "text": "Apúntate a un plan con gente nueva: un evento, una quedada o un juego de mesa." },
+    { "id": 4,  "range": "social",   "text": "Llama a esa persona con la que llevas tiempo queriendo quedar." },
+    { "id": 5,  "range": "active",   "text": "Ve al cine con alguien y después comentad la película tomando algo." },
+    { "id": 6,  "range": "active",   "text": "Haz una excursión de domingo por un sitio cercano." },
+    { "id": 7,  "range": "active",   "text": "Queda para tomar algo en una terraza." },
+    { "id": 8,  "range": "active",   "text": "Prueba una actividad en grupo: bolera, escape room o karaoke." },
+    { "id": 9,  "range": "calm",     "text": "Da un paseo sin rumbo con tu música favorita." },
+    { "id": 10, "range": "calm",     "text": "Toma un café tranquilo con una sola persona." },
+    { "id": 11, "range": "calm",     "text": "Ve una película en casa con una manta y algo de picar." },
+    { "id": 12, "range": "calm",     "text": "Visita una librería o una cafetería donde puedas estar a tu aire." },
+    { "id": 13, "range": "relax",    "text": "Lee un rato ese libro que tienes pendiente." },
+    { "id": 14, "range": "relax",    "text": "Pon una playlist tranquila y no hagas nada más." },
+    { "id": 15, "range": "relax",    "text": "Cocina algo rico solo para ti." },
+    { "id": 16, "range": "relax",    "text": "Date una ducha larga y ponte ropa cómoda." },
+    { "id": 17, "range": "airplane", "text": "Descansa y deja el móvil en otra habitación." },
+    { "id": 18, "range": "airplane", "text": "Prepara algo rico, ponte tu serie favorita y disfruta de una tarde sin compromisos." },
+    { "id": 19, "range": "airplane", "text": "Duerme una siesta sin poner alarma." },
+    { "id": 20, "range": "airplane", "text": "Desconecta: sin mensajes, sin redes y sin culpa." }
+  ]
+}

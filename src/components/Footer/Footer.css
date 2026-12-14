@@ -1,0 +1,10 @@
+.footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.footer p {
+  margin: 0;
+}
