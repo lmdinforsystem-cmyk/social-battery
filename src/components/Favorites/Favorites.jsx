@@ -17,10 +17,21 @@ function Favorites({ favorites, onRemove }) {
         {favorites.map((fav) => {
           const range = RANGES.find((r) => r.id === fav.range);
           return (
-            <li key={fav.id} className="favorites-item">
-              <span className="favorites-text">
-                {range?.emoji} {fav.text}
-              </span>
+            <li
+              key={fav.id}
+              className="favorites-item"
+              style={
+                range
+                  ? { borderColor: range.color, backgroundColor: `${range.color}33` }
+                  : undefined
+              }
+            >
+              <div className="favorites-info">
+                <p className="favorites-mode">
+                  {range?.emoji} {range?.label}
+                </p>
+                <p className="favorites-text">{fav.text}</p>
+              </div>
               <button
                 className="favorites-remove"
                 onClick={() => onRemove(fav.id)}
