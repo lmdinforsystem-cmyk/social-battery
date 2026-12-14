@@ -1,0 +1,60 @@
+.recommendation {
+  margin-top: 24px;
+  padding: 16px;
+  border: 3px solid #ddd;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.recommendation-level {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.recommendation-mode {
+  margin: 8px 0 16px;
+  font-size: 1.2rem;
+}
+
+.recommendation-intro {
+  margin: 0 0 8px;
+  font-weight: bold;
+}
+
+.recommendation-text {
+  margin: 0 0 16px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.recommendation-error {
+  color: #b3261e;
+}
+
+.recommendation-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #444;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) { 
+  .recommendation {
+    padding: 24px;
+  }
+
+  .recommendation-btn {
+    width: auto;
+    padding: 12px 24px;
+  }
+
+  .recommendation-btn:hover {
+    background: #222;
+  }
+}
