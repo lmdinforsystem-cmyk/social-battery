@@ -1,49 +1,58 @@
 .header {
-  padding: 16px;
+  padding: 20px 16px 16px;
   text-align: center;
-  background: #fff;
-  border-bottom: 1px solid #eee;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
 }
 
 .header-title {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
 }
 
 .header-subtitle {
   margin: 4px 0 0;
   font-size: 0.9rem;
-  color: #666;
+  color: var(--text-soft);
 }
+
 .header-nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
 .header-link {
-  padding: 8px 14px;
-  border: 2px solid #ddd;
+  padding: 8px 16px;
+  border: 2px solid var(--border);
   border-radius: 999px;
-  background: white;
-  font-size: 0.85rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .header-link.active {
-  border-color: #444;
-  background: #444;
+  border-color: var(--accent);
+  background: var(--accent);
   color: white;
 }
 
 @media (min-width: 768px) {
   .header {
-    padding: 24px;
+    padding: 28px 24px 20px;
   }
 
   .header-title {
-    font-size: 2rem;
+    font-size: 2.2rem;
+  }
+
+  .header-link:hover {
+    border-color: var(--accent);
   }
 }
