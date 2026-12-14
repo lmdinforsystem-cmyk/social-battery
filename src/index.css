@@ -1,3 +1,18 @@
+:root {
+  --bg: #fdf6f0;
+  --surface: #ffffff;
+  --text: #3d3a4b;
+  --text-soft: #7a7688;
+  --border: #efe3da;
+  --accent: #b8a1e3;
+  --accent-dark: #8e75c9;
+  --favorite: #e58aa8;
+  --danger: #c0504d;
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 6px 20px rgba(120, 100, 150, 0.12);
+}
+
 *,
 *::before,
 *::after {
@@ -6,5 +21,11 @@
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  font-family: "Nunito", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+button {
+  font-family: inherit;
 }
