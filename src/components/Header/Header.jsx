@@ -9,8 +9,10 @@ const LINKS = [
 function Header({ view, onChangeView }) {
   return (
     <header className="header">
-      <h1 className="header-title">Social Battery 🔋</h1>
-      <p className="header-subtitle">¿Cuánta energía social te queda?</p>
+      <div className="header-brand">
+        <h1 className="header-title">Social Battery 🔋</h1>
+        <p className="header-subtitle">¿Cuánta energía social te queda?</p>
+      </div>
 
       <nav className="header-nav">
         {LINKS.map(({ id, label }) => (
