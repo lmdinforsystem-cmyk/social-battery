@@ -69,10 +69,7 @@ function App() {
         {view === "favorites" && (
           <Favorites favorites={favorites} onRemove={removeFavorite} />
         )}
-
-        {(view === "history" || view === "stats") && (
-          <p>Esta sección está en construcción.</p>
-        )}
+        
       </main>
       <Footer />
     </div>
