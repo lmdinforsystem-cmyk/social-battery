@@ -89,8 +89,6 @@ function App() {
         {view === "history" && (
           <History history={history} onClear={clearHistory} />
         )}
-
-        {view === "stats" && <p>Esta sección está en construcción.</p>}
       </main>
       <Footer />
     </div>
